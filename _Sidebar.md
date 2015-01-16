@@ -1,0 +1,11 @@
+* Tags
+ * [Native identifier](Tags#Tags#native-identifier)
+ * [Class](Tags#class)
+ * [Type](Tags#type)
+ * [Language](Tags#language)
+ * [Text](Tags#text)
+ * [URL](Tags#url)
+ * [Tag](Tags#tag)
+ * [Term](Tags#term)
+ * [Node](Tags#node)
+ * [Edge](Tags#edge)
