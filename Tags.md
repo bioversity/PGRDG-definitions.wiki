@@ -80,3 +80,59 @@ This tag holds a *string* which represents a reference to an edge, the latter's 
 | :----------------- | :------ | :----------------------------------------: |
 | `kTAG_EDGE_REF`    | `edge`  | [`kTYPE_REF_EDGE`](./Types#Edge reference) |
 
+
+### User
+ * This tag holds a <em>string</em> which represents a reference to a user, the latter's native identifier.
+
+| *define*           | *val*   | **Data type**                              |
+| :----------------- | :------ | :----------------------------------------: |
+| `kTAG_USER_REF`    | `user`  | [`kTYPE_REF_USER`](./Types#User reference) |
+
+
+### Unit
+This tag holds a <em>string</em> which represents a reference to a unit, the latter's native identifier.
+
+| *define*           | *val*   | **Data type**                              |
+| :----------------- | :------ | :----------------------------------------: |
+| `kTAG_UNIT_REF`    | `unit`  | [`kTYPE_REF_UNIT`](./Types#Edge reference) |
+
+
+### Geometry
+This offset represents the *geometry of a shape*, it is by default an array which can be nested at several levels, depending on the type of geometry. It is used in properties of type [`kTYPE_SHAPE`](Types#shape) to provide the shape geometry; incidentally, it is named  `coordinates` so that when used with the [`kTAG_TYPE`](Types#type) tag it forms a GeoJSON object.
+
+| *define*           | *val*       | **Data type**                | **Data kind**               |
+| :----------------- | :---------- | :--------------------------: | :.........................: |
+| `kTAG_GEOMETRY`    | `geometry`  | [`kTYPE_FLOAT`](Types#Float) | [`kTYPE_FLOAT`](Types#Edge) |
+
+
+### Radius
+This offset represents the <em>radius of a circle shape</em> in meters, it is used in conjuction with [`kTAG_TYPE`](Types#yype) and [`kTAG_GEOMETRY`](Tags#geometry) to create a GeoJSON circle shape.
+
+| *define*         | *val*    | **Data type**            |
+| :--------------- | :------- | :----------------------: |
+| `kTAG_RADIUS`    | `radius` | [`kTYPE_INT`](Types#int) |
+
+
+### Full text values, weight 10
+This offset is automatically filled with all distinct values coming from all properties whose tag has a kind of [`kTYPE_FULL_TEXT_10`](Types#full-text-10), enumerated values will be resolved to the default language label. This field will be indexed for full-text search with weight 10.
+
+| *define*            | *val*      | **Data type**                  | **Data kind**            |
+| :------------------ | :--------- | :----------------------------: | :----------------------: |
+| `kTAG_FULL_TEXT_10` | `text-10`  | [`kTYPE_STRING`](Types#string) | [kTYPE_LIST](Types#list) |
+
+
+### Full text values, weight 6
+This offset is automatically filled with all distinct values coming from all properties whose tag has a kind of [`kTYPE_FULL_TEXT_06`](Types#full-text-06), enumerated values will be resolved to the default language label. This field will be indexed for full-text search with weight 06.
+
+| *define*            | *val*      | **Data type**                  | **Data kind**            |
+| :------------------ | :--------- | :----------------------------: | :----------------------: |
+| `kTAG_FULL_TEXT_06` | `text-06`  | [`kTYPE_STRING`](Types#string) | [kTYPE_LIST](Types#list) |
+
+
+### Full text values, weight 3
+This offset is automatically filled with all distinct values coming from all properties whose tag has a kind of [`kTYPE_FULL_TEXT_03`](Types#full-text-03), enumerated values will be resolved to the default language label. This field will be indexed for full-text search with weight 03.
+
+| *define*            | *val*      | **Data type**                  | **Data kind**            |
+| :------------------ | :--------- | :----------------------------: | :----------------------: |
+| `kTAG_FULL_TEXT_10` | `text-03`  | [`kTYPE_STRING`](Types#string) | [kTYPE_LIST](Types#list) |
+
