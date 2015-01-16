@@ -1,4 +1,4 @@
-* Tags
+* [[Tags]]
  * [Native identifier](Tags#Tags#native-identifier)
  * [Class](Tags#class)
  * [Type](Tags#type)
